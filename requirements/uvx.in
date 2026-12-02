@@ -1,4 +1,5 @@
 commitizen
 pre-commit
+prek
 pylint
 tox
