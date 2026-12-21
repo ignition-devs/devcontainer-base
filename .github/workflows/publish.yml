@@ -18,7 +18,7 @@ jobs:
       matrix:
         variant: [jython, python]
     with:
-      registry-image: quay.io/ignition-devs/devcontainer-base
+      registry-image: quay.io/coatldev/ignition-devcontainer-base
       metadata-tags: |
         ${{ matrix.variant }}
       registry-address: quay.io
