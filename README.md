@@ -1,6 +1,6 @@
 # ignition-devs devcontainer base images
 
-[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/ignition-devs/devcontainer-base/main.svg)](https://results.pre-commit.ci/latest/github/ignition-devs/devcontainer-base/main)
+[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/coatl-dev/ignition-devcontainer-base/coatl.svg)](https://results.pre-commit.ci/latest/github/coatl-dev/ignition-devcontainer-base/coatl)
 
 Base images for our development workspace needs.
 
