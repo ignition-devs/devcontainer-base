@@ -14,5 +14,5 @@ Base images for our development workspace needs.
 On your devcontainer Dockerfile add this line:
 
 ```dockerfile
-FROM quay.io/coatl-dev/ignition-devcontainer-base:<tag>
+FROM quay.io/coatldev/ignition-devcontainer-base:<tag>
 ```
